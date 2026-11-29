@@ -7,7 +7,7 @@ import {
   Hammer,
   RotateCcw,
 } from 'lucide-react';
-import { BUDGET_KITS, COLOR_SECTORS } from '../data/colorData';
+import { BUDGET_KITS } from '../data/colorData';
 import { ColorSector } from '../types';
 import { ColorWheelSvg, SectorId } from './ColorWheelSvg';
 
