@@ -1,0 +1,6 @@
+{
+  "name": "WARNA — MPI STEM Seni Rupa Kelas VII",
+  "description": "Media Pembelajaran Interaktif (MPI) STEM Seni Rupa Kelas VII tentang Warna Sekunder dan perancangan diagram warna dari bahan lukis murah.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
