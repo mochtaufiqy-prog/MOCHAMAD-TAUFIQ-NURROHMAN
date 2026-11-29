@@ -8,6 +8,7 @@ import {
 } from 'lucide-react';
 import { LEARNING_PARTS } from '../data/colorData';
 import { LearningPartId, ModuleId } from '../types';
+import heroColorMaterialsImg from '../assets/images/hero_color_materials_1795852660441.jpg';
 
 interface HomePageProps {
   completedParts: Record<LearningPartId, boolean>;
@@ -101,7 +102,7 @@ export const HomePage: React.FC<HomePageProps> = ({
           <div className="relative flex-1 min-h-[260px] bg-slate-100">
             {!heroImgFailed ? (
               <img
-                src="/src/assets/images/hero_color_materials_1795852660441.jpg"
+                src={heroColorMaterialsImg}
                 alt="Eksperimen bahan lukis murah dari pewarna alami kunyit, pandan, buah naga, cat siswa, dan diagram lingkaran warna enam bagian"
                 referrerPolicy="no-referrer"
                 onError={() => setHeroImgFailed(true)}

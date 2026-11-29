@@ -8,6 +8,7 @@ import {
   FlaskConical,
   RotateCcw,
 } from 'lucide-react';
+import pigmentMixingStrokesImg from '../assets/images/pigment_mixing_strokes_1795852661342.jpg';
 
 type PrimaryId = 'merah' | 'kuning' | 'biru';
 type SecondaryId = 'jingga' | 'hijau' | 'ungu';
@@ -592,7 +593,7 @@ export const Part1Misteri: React.FC<Part1MisteriProps> = ({
             <div className="aspect-video bg-slate-100">
               {!strokeImgFailed ? (
                 <img
-                  src="/src/assets/images/pigment_mixing_strokes_1795852661342.jpg"
+                  src={pigmentMixingStrokesImg}
                   alt="Sapuan kuas pigmen merah, kuning, dan biru yang bercampur menjadi jingga, hijau, dan ungu di atas kertas gambar"
                   referrerPolicy="no-referrer"
                   onError={() => setStrokeImgFailed(true)}
